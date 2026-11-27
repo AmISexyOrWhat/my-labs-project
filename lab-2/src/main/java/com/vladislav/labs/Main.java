@@ -4,8 +4,13 @@ import org.flywaydb.core.Flyway;
 
 public class Main {
     public static void main(String[] args) {
+
+        String dbUrl = System.getenv().getOrDefault("DB_URL", "jdbc:postgresql://localhost:5433/lab2_db");
+        String dbUser = System.getenv().getOrDefault("DB_USER", "user");
+        String dbPass = System.getenv().getOrDefault("DB_PASS", "password");
+
         Flyway flyway = Flyway.configure()
-                .dataSource("jdbc:postgresql://localhost:5433/lab2_db", "user", "password")
+                .dataSource(dbUrl, dbUser, dbPass)
                 .schemas("planet_schema")
                 .locations("classpath:db/migration")
                 .load();
