@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>com.karandashov.labs</groupId>
+        <groupId>com.vladislav.labs.Main</groupId>
         <artifactId>my-labs-project</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
@@ -35,7 +35,7 @@
                     <archive>
                         <manifest>
                             <!-- ВНИМАНИЕ!!! Тут должен быть твой пакет/Main, это просто пример!!! -->
-                            <mainClass>com.Vladislav.labs.Main</mainClass>
+                            <mainClass>com.vladislav.labs.Main</mainClass>
                         </manifest>
                     </archive>
                 </configuration>

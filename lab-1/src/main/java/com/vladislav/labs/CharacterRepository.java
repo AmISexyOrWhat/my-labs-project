@@ -1,4 +1,4 @@
-package com.Vladislav.labs;
+package com.vladislav.labs;
 
 import java.io.*;
 import java.nio.charset.StandardCharsets;

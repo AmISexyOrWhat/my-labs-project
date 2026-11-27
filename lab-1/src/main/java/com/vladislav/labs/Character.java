@@ -1,4 +1,4 @@
-package com.Vladislav.labs;
+package com.vladislav.labs;
 
 import java.time.OffsetDateTime;
 
