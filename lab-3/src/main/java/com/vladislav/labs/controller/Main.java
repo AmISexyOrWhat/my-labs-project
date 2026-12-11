@@ -1,5 +1,11 @@
-package com.vladislav.labs;
+package com.vladislav.labs.controller;
 
+import com.vladislav.labs.model.Planet;
+import com.vladislav.labs.repository.PlanetRepository;
+import com.vladislav.labs.repository.PlanetRepositoryImpl;
+import com.vladislav.labs.service.PlanetNotFoundException;
+import com.vladislav.labs.service.PlanetService;
+import com.vladislav.labs.service.PlanetServiceImpl;
 import io.javalin.Javalin;
 import org.flywaydb.core.Flyway;
 

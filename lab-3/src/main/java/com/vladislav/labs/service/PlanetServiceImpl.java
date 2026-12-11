@@ -1,4 +1,7 @@
-package com.vladislav.labs;
+package com.vladislav.labs.service;
+
+import com.vladislav.labs.model.Planet;
+import com.vladislav.labs.repository.PlanetRepository;
 
 import java.util.List;
 

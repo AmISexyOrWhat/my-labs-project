@@ -1,5 +1,6 @@
-package com.vladislav.labs;
+package com.vladislav.labs.repository;
 
+import com.vladislav.labs.model.Planet;
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
 

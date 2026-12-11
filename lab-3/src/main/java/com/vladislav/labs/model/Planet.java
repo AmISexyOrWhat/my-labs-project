@@ -1,4 +1,4 @@
-package com.vladislav.labs;
+package com.vladislav.labs.model;
 
 public class Planet {
     private Integer id;

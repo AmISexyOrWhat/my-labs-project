@@ -1,4 +1,4 @@
-package com.vladislav.labs;
+package com.vladislav.labs.repository;
 
 public class DatabaseException extends RuntimeException {
     public DatabaseException(String message, Throwable cause) {
